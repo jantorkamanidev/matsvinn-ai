@@ -1,0 +1,149 @@
+Matsvinn – bildkällor och ändringar för version C
+
+Bilder: 319 original plus en spegelvänd/ljusjusterad variant per original.
+Nya foton: Wikimedia Commons. Ett foto per bildserie. Alla nya foton har beskurits till kvadrat och storleksanpassats.
+Några foton visar återupplagda rester som visuella mängdexempel; de visar inte att maten slängdes.
+Foton behåller de individuella licenserna nedan; bearbetningar av CC BY-SA-foton erbjuds under motsvarande licens.
+Källor för äldre träningsmaterial finns i den tidigare förteckningen Matsvinn-bildkallor.txt samt LeFood-Set (https://doi.org/10.17632/cchsk79jkt.1).
+
+NYA ORIGINALFOTON
+commons-003 • Ingen Mat • Snett uppifrån
+Finished meal empty plate at Highgate Cricket Club, Crouch End, angle view.jpg – Acabashi
+https://commons.wikimedia.org/wiki/File:Finished_meal_empty_plate_at_Highgate_Cricket_Club%2C_Crouch_End%2C_angle_view.jpg
+Licens: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+Ljus tallrik på ett utomhusbord; såsspår, bestick och en servett.
+
+commons-005 • Ingen Mat • Ovanifrån
+Liat Portal for Foodie Disorder - Empty plate after meal consumption with sauce residue and utensils.jpg – HaJunkiyada
+https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Empty_plate_after_meal_consumption_with_sauce_residue_and_utensils.jpg
+Licens: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+Ljus tallrik med såsspår och bestick mot mörk bakgrund.
+
+commons-017 • Ingen Mat • Snett uppifrån
+Finished meal cutlery layout.jpg – LunaEatsTuna
+https://commons.wikimedia.org/wiki/File:Finished_meal_cutlery_layout.jpg
+Licens: CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Tom tallrik med bestick och servett på ett träbord.
+
+commons-180 • Ingen Mat • Ovanifrån
+Empty plate..jpg – Brayandavidladino
+https://commons.wikimedia.org/wiki/File:Empty_plate..jpg
+Licens: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+Tom mönstrad tallrik på en brun yta.
+
+commons-181 • Ingen Mat • Låg sidovinkel
+Fasting 4-Fasting-a-glass-of-water-on-an-empty-plate.jpg – Dr Jean Fortunet
+https://commons.wikimedia.org/wiki/File:Fasting_4-Fasting-a-glass-of-water-on-an-empty-plate.jpg
+Licens: CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+Tom tallrik med ett genomskinligt glas på ett bord utomhus.
+
+commons-185 • Ingen Mat • Ovanifrån
+A dirty plate.png – LimSoo-jung
+https://commons.wikimedia.org/wiki/File:A_dirty_plate.png
+Licens: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+Tallrik med såsspår och ätpinnar mot mörkt underlag.
+
+commons-169 • Liten Mat • Låg sidovinkel
+Carrot cake half eaten.jpg – No machine-readable author provided. Dbenbenn assumed (based on copyright claims).
+https://commons.wikimedia.org/wiki/File:Carrot_cake_half_eaten.jpg
+Licens: CC BY-SA 3.0 http://creativecommons.org/licenses/by-sa/3.0/
+En liten synlig kakrest och smulor på en svart tallrik.
+
+commons-182 • Liten Mat • Snett uppifrån
+Empty plate, Hai Duong restaurant, Eden Center.jpg – Ser Amantio di Nicolao
+https://commons.wikimedia.org/wiki/File:Empty_plate,_Hai_Duong_restaurant,_Eden_Center.jpg
+Licens: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+Få grönsaksbitar, såsspår och ätpinnar på ljus tallrik.
+
+commons-012 • Mycket Mat • Snett uppifrån
+Thanksgiving Leftover Sandwich open faced.jpg – Marshall Astor
+https://commons.wikimedia.org/wiki/File:Thanksgiving_Leftover_Sandwich_open_faced.jpg
+Licens: CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/
+Rester återupplagda som smörgås på blå tallrik; exempel på synlig mängd.
+
+commons-026 • Mycket Mat • Snett uppifrån
+Battered cod potato wedges leftovers Capel Manor College café Enfield London England 02.jpg – Acabashi
+https://commons.wikimedia.org/wiki/File:Battered_cod_potato_wedges_leftovers_Capel_Manor_College_caf%C3%A9_Enfield_London_England_02.jpg
+Licens: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/
+Flera potatisklyftor och fisk kvar på en vit tallrik.
+
+commons-106 • Mycket Mat • Snett uppifrån
+What we did with the leftover Christmas dinner (8341881547).jpg – Peter O'Connor aka anemoneprojectors
+https://commons.wikimedia.org/wiki/File:What_we_did_with_the_leftover_Christmas_dinner_(8341881547).jpg
+Licens: CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0
+Rester återupplagda på en blå tallrik; exempel på synlig mängd.
+
+commons-184 • Mycket Mat • Snett uppifrån
+Milano's Café breakfast empty plate Russell Street Stroud Gloucestershire England.jpg – Acabashi
+https://commons.wikimedia.org/wiki/File:Milano%27s_Caf%C3%A9_breakfast_empty_plate_Russell_Street_Stroud_Gloucestershire_England.jpg
+Licens: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+En större mängd bönor och en korvbit kvar på ljus tallrik.
+
+commons-190 • Mycket Mat • Ovanifrån
+Limors Leftovers Lunch (56765773).jpg – Alpha from Melbourne, Australia
+https://commons.wikimedia.org/wiki/File:Limors_Leftovers_Lunch_(56765773).jpg
+Licens: CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0
+Rester återupplagda på en ljus tallrik; exempel på synlig mängd.
+
+GRANSKADE BILDER UR V2 (numrering i granskningskopian)
+train-0009.jpg • Borttagen • Oklar tallrik och oklar gräns mellan sås och fast mat i närbild.
+train-0012.jpg • Borttagen • Inzoomad mat utan synlig tallrik.
+train-0013.jpg • Borttagen • Kraftigt beskuret utsnitt av en större mängd; tallrikens storlek går inte att bedöma.
+train-0015.jpg • Borttagen • Närbild av färska fikon där utsnittet inte visar mängden på tallriken.
+train-0017.jpg • Borttagen • Två tallrikar med olika mängd, båda kraftigt avskurna.
+train-0018.jpg • Borttagen • Oskarp närbild, utsnittet visar inte en tydlig mängd på en tallrik.
+train-0020.jpg • Borttagen • Flera olika tallrikar i samma bild; mål för etiketten är oklart.
+train-0059.jpg • Omklassad till Ingen Mat • Såsspår och smulor, ingen tydlig fast rest.
+train-0196.jpg • Borttagen • Tallriken är till större delen utanför bilden.
+train-0227.jpg • Borttagen • Kraftig beskärning av målplattan; en andra tallrik syns.
+train-0288.jpg • Borttagen • Kraftig närbild utan läsbar tallrikskant.
+train-0290.jpg • Borttagen • Samma portion som andra bilder i serien; den tydliga sneda bilden 0289 behålls.
+train-0291.jpg • Borttagen • Samma portion som andra bilder i serien; den tydliga sneda bilden 0289 behålls.
+train-0403.jpg • Borttagen • Metallbricka med fack, inte en tydligt avgränsad tallrik.
+train-0409.jpg • Borttagen • Otydligt om de stora färgfälten är mat eller motiv på fatet.
+train-0418.jpg • Omklassad till Liten Mat • Flera små fasta matbitar syns på tallriken.
+train-0428.jpg • Borttagen • Flera likvärdiga tallrikar utan utpekat mål.
+train-0455.jpg • Borttagen • Visuellt nästan identisk med den tomma 0451, som behålls.
+train-0487.jpg • Omklassad till Liten Mat • Små fasta grönsaks- och matbitar syns.
+train-0488.jpg • Borttagen • Samma tallrik och matbitar som 0487.
+train-0489.jpg • Borttagen • Samma tallrik och matbitar som 0487.
+train-0490.jpg • Borttagen • Samma tallrik och matbitar som 0487.
+
+NYA FLIC-TESTFALL
+Fotona i detta avsnitt användes inte för träning. En tallrik beskars till 224 × 224 pixlar per bricka. Källa: Piccoli m.fl. (2026), CC BY 4.0, https://doi.org/10.3390/app16115465.
+G01 • 2024-07-15_1201_post.png • Second • Ingen Mat • 0 g
+https://drive.google.com/file/d/18QgW_aM5kVR6SII9rupWxWYI572TORa4/view
+Beskärning (x, y, bredd, höjd): 328, 168, 206, 206
+G02 • 2024-07-15_1202_post.png • Second • Ingen Mat • 0 g
+https://drive.google.com/file/d/1z3GOgmgCdkMNuEaN6zEA3APDp-JsGDmY/view
+Beskärning (x, y, bredd, höjd): 264, 190, 221, 221
+G03 • 2024-07-15_1203_post.png • First • Ingen Mat • 2 g
+https://drive.google.com/file/d/1ZI-LGRdKlEw-QI1Y0XBRhC37KV6WP6xI/view
+Beskärning (x, y, bredd, höjd): 207, 142, 206, 206
+G04 • 2024-07-22_1219_post.png • First • Ingen Mat • 1 g
+https://drive.google.com/file/d/1GlxJhetq5ciqLdj55amFl0ppsdtM9uhY/view
+Beskärning (x, y, bredd, höjd): 89, 214, 221, 221
+G05 • 2024-07-22_1210_post.png • Second • Liten Mat • 8 g
+https://drive.google.com/file/d/1t05jkD3sc3Fce5VGjVzV-yPfyM1gbagd/view
+Beskärning (x, y, bredd, höjd): 222, 211, 211, 211
+G06 • 2024-07-15_1220_post.png • Side • Liten Mat • 5 g
+https://drive.google.com/file/d/1VmwiwuOTP_PNrzx-zW-dL-i6DZTG2bBh/view
+Beskärning (x, y, bredd, höjd): 398, 55, 221, 221
+G07 • 2024-07-22_1215_post.png • Second • Liten Mat • 4 g
+https://drive.google.com/file/d/15FQUzHrSRBBmLxr1dOXa7d59r0iajD1X/view
+Beskärning (x, y, bredd, höjd): 192, 201, 221, 221
+G08 • 2024-07-22_1206_post.png • Second • Liten Mat • 4 g
+https://drive.google.com/file/d/1hHAj6zKzJ_WX1qWtuVBtcy40hbHyOab3/view
+Beskärning (x, y, bredd, höjd): 237, 154, 221, 221
+G09 • 2024-07-22_1204_post.png • Second • Mycket Mat • 141 g
+https://drive.google.com/file/d/1Rmu3ZWNRMzkC_xYiMKTwfD-d6neDhz4u/view
+Beskärning (x, y, bredd, höjd): 313, 206, 221, 221
+G10 • 2024-07-22_1201_post.png • Second • Mycket Mat • 129 g
+https://drive.google.com/file/d/1kcVnVrXDV8vhAInfsP2CGQp8Bxaa40Fq/view
+Beskärning (x, y, bredd, höjd): 377, 173, 221, 221
+G11 • 2024-07-15_1208_post.png • Second • Mycket Mat • 126 g
+https://drive.google.com/file/d/10sWb0DpAPS41sIVbLOQwRqEkK3X_78Gs/view
+Beskärning (x, y, bredd, höjd): 259, 197, 230, 230
+G12 • 2024-07-22_1224_post.png • Side • Mycket Mat • 124 g
+https://drive.google.com/file/d/1EDPh-uv8hXrqDdpdXgyZj74arGO_w_Jh/view
+Beskärning (x, y, bredd, höjd): 379, 214, 240, 240

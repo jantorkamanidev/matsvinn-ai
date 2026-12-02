@@ -33,7 +33,7 @@ npm run build
 
 Öppna `dist/index.html` i webbläsaren. Sidan innehåller modellvikter, testbilder och de bibliotek som behövs. `src/` innehåller gränssnittet och bildbehandlingen. Exporterna av modellerna B och C ligger i `models/`; klassernas ordning står i respektive `metadata.json`. Bilden beskärs till 224 × 224 RGB-pixlar och varje pixelvärde behandlas med `värde / 127 − 1`. Klass med högst modellpoäng blir svaret.
 
-`examples/testfall.json` anger facit, uppmätt vikt, bildkälla och exakt beskärning för varje exempel. Projektet innehåller det bildmaterial som behövs för att upprepa detta test. Träningen och det övriga bildmaterialet beskrivs i rapporten.
+`examples/testfall.json` anger facit, uppmätt vikt, bildkälla och exakt beskärning för varje exempel. Projektet innehåller det bildmaterial som behövs för att upprepa detta test. Se rapporten och [bildkällorna för version C](examples/traningsbilder-v3.txt) för träning och datarensning.
 
 ## Licenser
 
