@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Testa matsvinnsmodellen</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f0f3ee;
+      --white: #fff;
+      --ink: #1b2b24;
+      --quiet: #465850;
+      --forest: #204638;
+      --leaf: #dcebdc;
+      --line: #b8c6bc;
+      --red: #7c2927;
+      --radius: .45rem;
+      font: 100%/1.53 system-ui, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    [hidden] { display: none !important; }
+    ::selection { color: var(--ink); background: #cbe3cb; }
+    :focus-visible { outline: 3px solid #33764f; outline-offset: 3px; }
+    a { color: var(--forest); text-underline-offset: .2em; }
+    h1, h2, p { margin: 0; }
+
+    .wrap { width: min(100% - 2rem, 61rem); margin-inline: auto; }
+    header { background: var(--forest); color: var(--white); padding: 2rem 0 1.8rem; }
+    h1 { font-size: clamp(1.7rem, 4vw, 2.65rem); line-height: 1.12; letter-spacing: -.025em; }
+    header p { margin-top: .55rem; max-width: 62ch; color: #e2eee2; }
+
+    main { padding-block: 1.7rem 3rem; }
+    .workbench { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 4fr); gap: 1.2rem; }
+    .panel, .audit { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.2rem; }
+    h2 { font-size: 1.2rem; line-height: 1.25; }
+    h3 { font-size: 1rem; margin: 0; }
+    .muted { color: var(--quiet); font-size: .92rem; }
+    .hint { margin-top: .4rem; }
+    label { display: block; font-weight: 650; margin-bottom: .35rem; }
+    select, button { font: inherit; color: var(--ink); }
+    select { width: 100%; min-height: 2.65rem; background: var(--white); border: 1px solid #84968a; border-radius: var(--radius); padding: .45rem; }
+    button {
+      border: 1px solid var(--forest);
+      border-radius: var(--radius);
+      cursor: pointer;
+      font-weight: 650;
+      min-height: 2.65rem;
+      padding: .43rem .85rem;
+    }
+    button { color: var(--white); background: var(--forest); }
+    button:hover:not(:disabled) { background: #16392b; }
+    button.secondary { color: var(--forest); background: var(--white); }
+    button.secondary:hover:not(:disabled) { background: var(--leaf); }
+    button:disabled, select:disabled { opacity: .63; cursor: wait; }
+    .inputs h2 { margin-bottom: 1.15rem; }
+    #test-example { margin-top: .65rem; }
+    .your-photo { padding-top: 1.05rem; border-top: 1px solid var(--line); margin-top: 1.2rem; }
+    .result h2 { margin-bottom: .65rem; }
+    .status { min-height: 1.55em; }
+    .status.error { color: var(--red); }
+    .result-grid { display: grid; grid-template-columns: minmax(5.5rem, .75fr) minmax(0, 1.45fr); gap: .85rem; margin-top: .75rem; align-items: start; }
+    .result-grid figure { margin: 0; min-width: 0; }
+    .result-grid img { display: block; width: 100%; max-width: 13rem; height: auto; border-radius: var(--radius); }
+    figcaption { margin-top: .4rem; }
+    table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+    th, td { padding: .45rem .42rem; text-align: start; border-bottom: 1px solid var(--line); }
+    thead th { color: var(--quiet); font-weight: 650; }
+    #scores td { font-variant-numeric: tabular-nums; white-space: nowrap; }
+    #scores .winner { background: var(--leaf); font-weight: 700; }
+    .top-result { margin-bottom: .55rem; }
+    .verdict { color: var(--red); }
+    #top-result[hidden] { display: none; }
+    .score-note { margin-top: .75rem; max-width: 50ch; }
+
+    .audit { margin-top: 1.2rem; }
+    .audit-head { display: flex; justify-content: space-between; gap: .8rem 1rem; align-items: center; flex-wrap: wrap; }
+    #suite-status:not(:empty) { margin-top: .7rem; }
+    .summary { font-weight: 660; }
+    .scroll-table { overflow-x: auto; margin-top: .6rem; }
+    #suite-table td.bad { color: var(--red); font-weight: 650; }
+
+    details { margin-top: 1rem; color: var(--quiet); }
+    details p { margin-top: .5rem; }
+    summary { cursor: pointer; width: fit-content; color: var(--forest); text-underline-offset: .2em; }
+    noscript p { margin-bottom: 1rem; color: var(--red); }
+
+    @media (max-width: 46rem) {
+      header { padding-block: 1.45rem; }
+      .workbench { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 24rem) {
+      .wrap { width: calc(100% - 1.2rem); }
+      .panel, .audit { padding: .9rem; }
+      .result-grid { grid-template-columns: 1fr; }
+      .result-grid img { max-width: 11rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>Testa matsvinnsmodellen</h1>
+      <p>Välj en testbild eller ett eget foto av en tallrik. Du får svar från båda modellerna som jämförs i rapporten.</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <noscript><p>Öppna filen i Chrome eller Edge med JavaScript aktiverat.</p></noscript>
+    <div class="workbench">
+      <section class="panel inputs" aria-labelledby="input-title">
+        <h2 id="input-title">Välj bild</h2>
+        <label for="example">Exempel från rapporten</label>
+        <select id="example" disabled></select>
+        <button id="test-example" type="button" disabled>Testa exemplet</button>
+        <div class="your-photo">
+          <button type="button" class="secondary" id="choose-photo" disabled aria-describedby="upload-hint">Välj eget foto</button>
+          <input type="file" id="upload" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp" hidden>
+          <p class="muted hint" id="upload-hint">JPG, PNG eller WebP. Ha hela tallriken ungefär mitt i bilden. Fotot behandlas på din dator.</p>
+        </div>
+      </section>
+
+      <section class="panel result" id="result" aria-labelledby="result-title" aria-busy="false">
+        <h2 id="result-title">Modellens svar</h2>
+        <p id="status" class="status muted" role="status">Välj en bild för att se svaret här.</p>
+        <div id="output" class="result-grid" hidden>
+          <figure>
+            <div id="picture"></div>
+            <figcaption class="muted" id="photo-caption"></figcaption>
+          </figure>
+          <div>
+            <p class="top-result" id="top-result" hidden></p>
+            <table id="scores" aria-label="Modellpoäng per klass">
+              <thead>
+                <tr><th scope="col">Klass</th><th scope="col">B</th><th scope="col">C</th></tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+            <p class="muted score-note">Den högsta poängen i varje kolumn är modellens svar. Poängen säger inte hur ofta modellen har rätt.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <section class="audit" aria-labelledby="suite-title">
+      <div class="audit-head">
+        <div>
+          <h2 id="suite-title">Kontrollera testet i bilaga C</h2>
+          <p class="muted hint">Jämför B och C på samma 12 bilder.</p>
+        </div>
+        <button id="run-suite" class="secondary" type="button" disabled>Kör alla 12 testfall</button>
+      </div>
+      <p id="suite-status" role="status"></p>
+      <div class="scroll-table" id="suite-table" hidden>
+        <table aria-label="Resultat för de 12 fallen">
+          <thead><tr><th scope="col">Fall</th><th scope="col">Facit</th><th scope="col">Version B</th><th scope="col">Version C</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+    <details>
+      <summary>Om testfilen och bildkällan</summary>
+      <p>Modellvikterna från version B och C ingår i filen. Bilderna från FLIC är beskurna till en tallrik per bricka. Vid eget foto använder modellen det kvadratiska utsnitt som visas i resultatet.</p>
+      <p>Testbilder: Piccoli m.fl. (2026), <a href="https://doi.org/10.3390/app16115465">FLIC: A Real-World Dataset for Visual Estimation of Food Leftovers in Canteens</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Programbibliotek: TensorFlow.js, <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>.</p>
+    </details>
+  </main>
+  <!-- EMBEDDED_DEMO -->
+</body>
+</html>
