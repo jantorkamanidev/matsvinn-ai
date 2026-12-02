@@ -4,10 +4,14 @@
   "private": true,
   "license": "Apache-2.0",
   "scripts": {
-    "build": "python3 scripts/bygg.py"
+    "build": "python3 scripts/bygg.py",
+    "utvardera": "node scripts/utvardera.cjs"
   },
   "dependencies": {
     "@tensorflow/tfjs": "4.22.0",
     "@tensorflow/tfjs-backend-wasm": "4.22.0"
+  },
+  "devDependencies": {
+    "jpeg-js": "0.4.4"
   }
 }

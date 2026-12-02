@@ -22,6 +22,7 @@ def read_model(folder):
     weights = b"".join((folder / file).read_bytes() for group in groups for file in group["paths"])
     return {
         "labels": metadata["labels"],
+        "imageSize": metadata["imageSize"],
         "topology": topology["modelTopology"],
         "specs": [spec for group in groups for spec in group["weights"]],
         "weights": b64(weights),
@@ -35,20 +36,8 @@ def wrap_script(path):
 
 
 def build(output):
-    examples = ROOT / "examples"
-    records = json.loads((examples / "testfall.json").read_text(encoding="utf-8"))
     data = {
-        "cases": [
-            {
-                "case": example["case"],
-                "label": example["label"],
-                "grams": example["gramsLeft"],
-                "description": example["description"],
-                "image": "data:image/jpeg;base64," + b64((examples / example["file"]).read_bytes()),
-            }
-            for example in records
-        ],
-        "models": [read_model(ROOT / "models" / name) for name in ("b", "c")],
+        "model": read_model(ROOT / "models" / "d"),
         "wasm": {file.name: b64(file.read_bytes()) for file in sorted(WASM.glob("*.wasm"))},
     }
     if not data["wasm"]:
@@ -58,10 +47,10 @@ def build(output):
     license_text = (ROOT / "LICENSE").read_text(encoding="utf-8")
     embed = [
         "<!-- Apache License 2.0\n" + license_text + "\n-->",
-        '<script id="demo-data" type="application/json">' + payload + "</script>",
+        '<script id="model-data" type="application/json">' + payload + "</script>",
         wrap_script(TFJS / "tf.min.js"),
         wrap_script(WASM / "tf-backend-wasm.js"),
-        wrap_script(src / "test.js"),
+        wrap_script(src / "classify.js"),
     ]
     html = (src / "test.html").read_text(encoding="utf-8")
     output.parent.mkdir(parents=True, exist_ok=True)

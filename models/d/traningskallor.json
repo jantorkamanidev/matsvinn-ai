@@ -1,0 +1,83 @@
+[
+  {
+    "id": 202,
+    "title": "File:Copped Hall house and gardens open day event finished food plate, Essex, England 1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Copped_Hall_house_and_gardens_open_day_event_finished_food_plate,_Essex,_England_1.jpg",
+    "author": "Acabashi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "label": "Ingen Mat"
+  },
+  {
+    "id": 208,
+    "title": "File:An Empty plat of Grapes.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:An_Empty_plat_of_Grapes.jpg",
+    "author": "Robinkhokhar",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "label": "Ingen Mat"
+  },
+  {
+    "id": 221,
+    "title": "File:Hackman cutlery.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Hackman_cutlery.JPG",
+    "author": "MKFI",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "label": "Ingen Mat"
+  },
+  {
+    "id": 205,
+    "title": "File:Liver bacon and chips sausage egg tomato remains at Starmugs Cafe on Lordship Lane Tottenham London England.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Liver_bacon_and_chips_sausage_egg_tomato_remains_at_Starmugs_Cafe_on_Lordship_Lane_Tottenham_London_England.jpg",
+    "author": "Acabashi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "label": "Mycket Mat"
+  },
+  {
+    "id": 206,
+    "title": "File:Milano's Café pork loin and veg Russell Street Stroud Gloucestershire England 04.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Milano%27s_Caf%C3%A9_pork_loin_and_veg_Russell_Street_Stroud_Gloucestershire_England_04.jpg",
+    "author": "Acabashi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "label": "Mycket Mat"
+  },
+  {
+    "id": "031_438",
+    "file": "031_438.jpg",
+    "dish": "Orek tempe",
+    "visuell": 4,
+    "grams": 10,
+    "gramsBefore": 30,
+    "sourceFile": "031_438_DSC_0693_aft.JPG",
+    "label": "Liten Mat",
+    "license": "CC BY 4.0",
+    "source": "https://doi.org/10.17632/cchsk79jkt.1"
+  },
+  {
+    "id": "009_237",
+    "file": "009_237.jpg",
+    "dish": "Bali Telur",
+    "visuell": 4,
+    "grams": 15,
+    "gramsBefore": 61,
+    "sourceFile": "009_237_DSC_0876_aft.JPG",
+    "label": "Liten Mat",
+    "license": "CC BY 4.0",
+    "source": "https://doi.org/10.17632/cchsk79jkt.1"
+  },
+  {
+    "id": "014_225",
+    "file": "014_225.jpg",
+    "dish": "ikan bb asam manis",
+    "visuell": 4,
+    "grams": 19,
+    "gramsBefore": 60,
+    "sourceFile": "014_225_DSC_0786_aft.JPG",
+    "label": "Liten Mat",
+    "license": "CC BY 4.0",
+    "source": "https://doi.org/10.17632/cchsk79jkt.1"
+  }
+]

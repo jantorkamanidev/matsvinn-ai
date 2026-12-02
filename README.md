@@ -2,38 +2,40 @@
 
 Det här är mitt gymnasiearbete på Teknikprogrammet. Jag undersökte om en bildmodell kan skilja mellan en tallrik med **ingen, lite eller mycket mat kvar**, och om bättre träningsbilder gör någon skillnad.
 
-[Testa modellen i webbläsaren](https://jantorkamanidev.github.io/matsvinn-ai/) · [Läs gymnasiearbetet](https://docs.google.com/document/d/1atMpCEL3v-OJPM8S1LglM8Ssp0Gg0qmy3qMwSOQdLik/view)
+[Använd modellen i webbläsaren](https://jantorkamanidev.github.io/matsvinn-ai/) · [Läs gymnasiearbetet](https://docs.google.com/document/d/1atMpCEL3v-OJPM8S1LglM8Ssp0Gg0qmy3qMwSOQdLik/view)
 
 ## Prova modellen
 
-1. Öppna testsidan. Klicka på **Testa exemplet** för att prova fall G06. Version B väljer *Mycket Mat* och version C väljer *Liten Mat*. Facit var *Liten Mat*.
-2. Välj ett annat dokumenterat fall eller klicka på **Välj eget foto**. Båda modellerna körs i webbläsaren. Egna foton stannar på din enhet.
-3. Välj **Kör alla 12 testfall** för att upprepa jämförelsen i bilaga C. Sidan visar antal rätt och svaren på varje bild.
+Öppna webbsidan och klicka på **Välj foto**. Använd en JPG-, PNG- eller WebP-bild där hela tallriken ligger ungefär mitt i bilden. Sidan visar klass och modellpoäng för version D. Fotot stannar på din enhet.
 
-G05 är ett bra motexempel: båda modellerna gav över 98 % modellpoäng till *Mycket Mat*, trots att facit var *Liten Mat*. Modellpoängen på en bild är något annat än träffsäkerheten i ett test.
+Modellpoängen gäller den enskilda bilden. En hög poäng kan också följa ett felaktigt svar.
 
 ## Vad försöket visade
 
-| Testbilder | Version A | Version B | Version C |
-|---|---:|---:|---:|
-| LeFood-Set, tidigare test | 24/36 | 31/36 | 28/36 |
-| FLIC, tidigare test | 7/9 | 6/9 | 5/9 |
-| FLIC, två nya fotodagar | – | 8/12 | 10/12 |
+| Testbilder | Version A | Version B | Version C | Version D |
+|---|---:|---:|---:|---:|
+| LeFood-Set, tidigare test | 24/36 | 31/36 | 28/36 | 29/36 |
+| FLIC, tidigare test | 7/9 | 6/9 | 5/9 | 7/9 |
+| FLIC, två andra fotodagar | – | 8/12 | 10/12 | 11/12 |
 
-Version C klarade fler av de nya FLIC-fallen med lite mat men fick färre rätt på de äldre bilderna. Modellen bedömer synliga rester. Den väger inte det som ligger på tallriken och den har inte validerats i en svensk skolmatsal. De tolv nya testbilderna togs ovanifrån, även om en del av de nya träningsbilderna togs från andra vinklar.
+En bild med en liten matbit på en ljus tallrik och mörka bestick visade en svaghet: version C svarade *Ingen Mat*. Version D granskar hela utsnittet och fem överlappande närbilder. Den tränades även med åtta nya originalfoton och 60 bildmontage där små matbitar lades på olika tomma tallrikar. Fotot som avslöjade felet hölls utanför träningen och fick sedan svaret *Liten Mat*.
+
+På de 57 dokumenterade bilderna gick modellen från 43 till 47 rätt i Chrome. *Liten Mat* gick från 13 till 17 rätt av 19. *Ingen Mat* gav 17 rätt av 19 i båda versionerna. Det här var en kontroll på tidigare använda testbilder. Modellen väger inte rester och har inte validerats i en svensk skolmatsal.
 
 ## Kör eller bygg vidare
 
-På testsidan går det att spara sidan som en enda HTML-fil och köra den lokalt. För att bygga sidan från källkoden behövs Node.js och Python 3:
+För att bygga sidan från källkoden behövs Node.js och Python 3:
 
 ```sh
 npm ci
 npm run build
 ```
 
-Öppna `dist/index.html` i webbläsaren. Sidan innehåller modellvikter, testbilder och de bibliotek som behövs. `src/` innehåller gränssnittet och bildbehandlingen. Exporterna av modellerna B och C ligger i `models/`; klassernas ordning står i respektive `metadata.json`. Bilden beskärs till 224 × 224 RGB-pixlar och varje pixelvärde behandlas med `värde / 127 − 1`. Klass med högst modellpoäng blir svaret.
+Öppna `dist/index.html` i webbläsaren. Filen innehåller version D och de bibliotek som behövs för att köra modellen lokalt. `src/` innehåller gränssnittet och bildbehandlingen. Modellexporterna B, C och D ligger i `models/`; klassernas ordning står i respektive `metadata.json`. Bilden beskärs till 224 × 224 RGB-pixlar och varje pixelvärde behandlas med `värde / 127 − 1`. Klass med högst modellpoäng blir svaret.
 
-`examples/testfall.json` anger facit, uppmätt vikt, bildkälla och exakt beskärning för varje exempel. Projektet innehåller det bildmaterial som behövs för att upprepa detta test. Se rapporten och [bildkällorna för version C](examples/traningsbilder-v3.txt) för träning och datarensning.
+De tolv testfallen i bilaga C körs nu separat från webbsidan. Kör `npm run utvardera` (eller `npm run utvardera -- d` för bara den senaste versionen) efter `npm ci` för att se facit och svar per bild.
+
+`examples/testfall.json` anger facit, uppmätt vikt, bildkälla och exakt beskärning för varje exempel. Se rapporten och [bildkällorna för C](examples/traningsbilder-v3.txt) respektive [för D](models/d/traningskallor.json) för träning och datarensning.
 
 ## Licenser
 
