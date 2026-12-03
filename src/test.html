@@ -7,126 +7,121 @@
   <style>
     :root {
       color-scheme: light;
-      --paper: #f0f3ee;
-      --white: #fff;
       --ink: #1b2b24;
       --quiet: #465850;
       --forest: #204638;
-      --leaf: #dcebdc;
-      --line: #b8c6bc;
+      --line: #d7ddd8;
       --red: #7c2927;
-      --radius: .45rem;
-      font: 100%/1.53 system-ui, sans-serif;
       color: var(--ink);
-      background: var(--paper);
+      background: white;
+      font: 100%/1.5 system-ui, sans-serif;
     }
 
     * { box-sizing: border-box; }
     body { margin: 0; }
-    [hidden] { display: none !important; }
-    ::selection { color: var(--ink); background: #cbe3cb; }
-    :focus-visible { outline: 3px solid #33764f; outline-offset: 3px; }
-    a { color: var(--forest); text-underline-offset: .2em; }
-    h1, h2, p { margin: 0; }
+    ::selection { background: #dcebdc; color: var(--ink); }
+    :focus-visible { outline: 2px solid #33764f; outline-offset: 4px; }
+    a { color: var(--forest); text-underline-offset: .15em; }
 
-    .wrap { width: min(100% - 2rem, 61rem); margin-inline: auto; }
-    header { background: var(--forest); color: var(--white); padding: 2rem 0 1.8rem; }
-    h1 { font-size: clamp(1.7rem, 4vw, 2.65rem); line-height: 1.12; letter-spacing: -.025em; }
-    header p { margin-top: .55rem; max-width: 62ch; color: #e2eee2; }
+    main {
+      max-width: 38rem;
+      margin-inline: auto;
+      padding: clamp(1.5rem, 5vw, 3rem) 1.25rem 3rem;
+    }
 
-    main { padding-block: 1.7rem 3rem; }
-    .workbench { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 4fr); gap: 1.2rem; align-items: start; }
-    .panel { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.2rem; }
-    h2 { font-size: 1.2rem; line-height: 1.25; }
-    .muted { color: var(--quiet); font-size: .92rem; }
-    .hint { margin-top: .4rem; }
+    h1 {
+      margin: 0 0 .5rem;
+      font-size: clamp(1.5rem, 4vw, 2rem);
+      font-weight: 600;
+      line-height: 1.2;
+    }
+
+    p { margin: 0; }
+    .picker { margin-top: 1.25rem; }
     button {
+      min-height: 2.75rem;
+      padding: .5rem .75rem;
+      border: 1px solid #718077;
+      border-radius: .25rem;
+      background: white;
+      color: var(--ink);
       font: inherit;
-      border: 1px solid var(--forest);
-      border-radius: var(--radius);
       cursor: pointer;
-      font-weight: 650;
-      min-height: 2.65rem;
-      padding: .43rem .85rem;
     }
-    button { color: var(--white); background: var(--forest); }
-    button:hover:not(:disabled) { background: #16392b; }
-    button:disabled { opacity: .63; cursor: wait; }
-    .inputs h2 { margin-bottom: 1.15rem; }
-    .result h2 { margin-bottom: .65rem; }
-    .status { min-height: 1.55em; }
-    .status.error { color: var(--red); }
-    .result-grid { display: grid; grid-template-columns: minmax(5.5rem, .75fr) minmax(0, 1.45fr); gap: .85rem; margin-top: .75rem; align-items: start; }
-    .result-grid figure { margin: 0; min-width: 0; }
-    .result-grid img { display: block; width: 100%; max-width: 13rem; height: auto; border-radius: var(--radius); }
-    figcaption { margin-top: .4rem; }
-    table { width: 100%; border-collapse: collapse; font-size: .92rem; }
-    th, td { padding: .45rem .42rem; text-align: start; border-bottom: 1px solid var(--line); }
-    thead th { color: var(--quiet); font-weight: 650; }
-    #scores td { font-variant-numeric: tabular-nums; white-space: nowrap; }
-    #scores .winner { background: var(--leaf); font-weight: 700; }
-    .score-note { margin-top: .75rem; max-width: 50ch; }
+    button:hover:not(:disabled) { background: #f0f3ee; }
+    button:disabled { opacity: .65; cursor: wait; }
+    .note { margin-top: .5rem; color: var(--quiet); font-size: .875rem; }
 
-    details { margin-top: 1rem; color: var(--quiet); }
-    details p { margin-top: .5rem; }
-    summary { cursor: pointer; width: fit-content; color: var(--forest); text-underline-offset: .2em; }
-    noscript p { margin-bottom: 1rem; color: var(--red); }
+    .status:not(:empty) { margin-top: 1.5rem; }
+    .status { font-weight: 600; }
+    .status.error, noscript p { color: var(--red); }
+    figure { margin: .75rem 0 0; }
+    figure img { display: block; max-width: 100%; height: auto; }
 
-    @media (max-width: 46rem) {
-      header { padding-block: 1.45rem; }
-      .workbench { grid-template-columns: 1fr; }
+    details { margin-top: .75rem; }
+    summary { color: var(--forest); cursor: pointer; width: fit-content; }
+    table {
+      width: min(100%, 20rem);
+      margin-top: .5rem;
+      border-collapse: collapse;
     }
-    @media (max-width: 24rem) {
-      .wrap { width: calc(100% - 1.2rem); }
-      .panel { padding: .9rem; }
-      .result-grid { grid-template-columns: 1fr; }
-      .result-grid img { max-width: 11rem; }
+    th, td { padding: .5rem 0; text-align: start; border-bottom: 1px solid var(--line); }
+    th { font-weight: 500; }
+    th:last-child, td {
+      padding-inline-start: .5rem;
+      text-align: end;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+    .winner { font-weight: 600; }
+
+    footer {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem 1rem;
+      margin-top: 1.5rem;
+      padding-top: .75rem;
+      border-top: 1px solid var(--line);
+      font-size: .875rem;
     }
   </style>
 </head>
 <body>
-  <header>
-    <div class="wrap">
-      <h1>Matsvinn med bildklassificering</h1>
-      <p>Välj ett foto av en tallrik. Modellen bedömer om den ser ingen, lite eller mycket mat kvar.</p>
-    </div>
-  </header>
-  <main class="wrap">
-    <noscript><p>Öppna filen i Chrome eller Edge med JavaScript aktiverat.</p></noscript>
-    <div class="workbench">
-      <section class="panel inputs" aria-labelledby="input-title">
-        <h2 id="input-title">Ditt foto</h2>
-        <button type="button" id="choose-photo" disabled aria-describedby="upload-hint">Välj foto</button>
-        <input type="file" id="upload" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp" hidden>
-        <p class="muted hint" id="upload-hint">JPG, PNG eller WebP. Ha hela tallriken mitt i bilden. Fotot stannar på din enhet.</p>
-      </section>
+  <main>
+    <h1>Matsvinn med bildklassificering</h1>
+    <p>Modellen klassificerar fotot som Ingen Mat, Liten Mat eller Mycket Mat.</p>
+    <noscript><p class="note">Aktivera JavaScript för att analysera bilder.</p></noscript>
 
-      <section class="panel result" id="result" aria-labelledby="result-title" aria-busy="false">
-        <h2 id="result-title">Modellens svar</h2>
-        <p id="status" class="status muted" role="status">Välj en bild för att se svaret här.</p>
-        <div id="output" class="result-grid" hidden>
-          <figure>
-            <div id="picture"></div>
-            <figcaption class="muted">Utsnittet som modellen använde</figcaption>
-          </figure>
-          <div>
-            <table id="scores" aria-label="Modellpoäng per klass">
-              <thead>
-                <tr><th scope="col">Klass</th><th scope="col">Modellpoäng</th></tr>
-              </thead>
-              <tbody></tbody>
-            </table>
-            <p class="muted score-note">Modellpoängen gäller den här bilden. Även en hög poäng kan vara ett felaktigt svar.</p>
-          </div>
-        </div>
-      </section>
+    <div class="picker">
+      <button type="button" id="choose-photo" disabled aria-describedby="upload-hint">Välj foto</button>
+      <input type="file" id="upload" accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp" hidden>
+      <p class="note" id="upload-hint">Ha hela tallriken i bilden. Fotot stannar på din enhet.</p>
     </div>
 
-    <details>
-      <summary>Om gymnasiearbetet</summary>
-      <p>Sidan hör till ett gymnasiearbete på Teknikprogrammet. <a href="https://docs.google.com/document/d/1atMpCEL3v-OJPM8S1LglM8Ssp0Gg0qmy3qMwSOQdLik/view">Läs rapporten</a> eller <a href="https://github.com/jantorkamanidev/matsvinn-ai">öppna projektet på GitHub</a>.</p>
-      <p>Version D klassificerar den synliga mängden på tallriken. Den uppskattar inte vikten i gram. Programbibliotek: TensorFlow.js, <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>.</p>
-    </details>
+    <p id="status" class="status" role="status"></p>
+    <div id="result" aria-busy="false">
+      <div id="output" hidden>
+        <figure>
+          <div id="picture"></div>
+          <figcaption class="note">Bildutsnittet som modellen använde</figcaption>
+        </figure>
+        <details>
+          <summary>Modellpoäng</summary>
+          <table id="scores" aria-label="Modellpoäng per klass">
+            <thead>
+              <tr><th scope="col">Klass</th><th scope="col">Poäng</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+          <p class="note">Modellpoängen gäller en bild. Träffsäkerhet mäts på testdata.</p>
+        </details>
+      </div>
+    </div>
+
+    <footer>
+      <a href="https://docs.google.com/document/d/1atMpCEL3v-OJPM8S1LglM8Ssp0Gg0qmy3qMwSOQdLik/view">Gymnasiearbetet</a>
+      <a href="https://github.com/jantorkamanidev/matsvinn-ai">GitHub</a>
+    </footer>
   </main>
   <!-- EMBEDDED_DEMO -->
 </body>
